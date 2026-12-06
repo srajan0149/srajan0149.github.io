@@ -87,8 +87,9 @@
             non-member functions they implement from
             <a href="https://cplusplus.com/">cplusplus.com</a> and
             <a href="https://cppreference.com/">cppreference.com</a> so that I
-            can provide those interfaces. But I will also leave out redundant
-            stuff like aliasing <code>cbegin</code> to <code>begin</code>.
+            can provide those interfaces. <del>But I will also leave out
+            redundant stuff like aliasing <code>cbegin</code> to
+            <code>begin</code>.</del> (Check PS at the bottom of the page)
         </p>
         <p>
             That was my road map.
@@ -192,6 +193,18 @@ class Array{
             video by the same person as the last video -
             <a href="https://youtu.be/26aW6aBVpk0">Back to Basics: Iterators in C++ - Nicolai Josuttis - CppCon 2023</a>
             .
+        </p>
+        <p>
+            <b>PS:</b>
+            The iterator youtube video was absolutely amazing and clarified a
+            lot of things. I came to know that <code>begin()</code> and
+            <code>cbegin()</code> have different use cases.
+            <code>cbegin()</code> returns a <code>const_iterator</code> so
+            that the underlying value can not be modified while iterating. And
+            earlier there used to be iterator base class which was used to
+            derive iterators for different containers, nowadays the
+            iterator base class is for pure abstraction and
+            <a href="https://youtu.be/26aW6aBVpk0?t=1950">everything that behaves like an iterator is an iterator</a>
         </p>
     </body>
 </html>
